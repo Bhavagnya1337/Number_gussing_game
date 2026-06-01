@@ -1,0 +1,23 @@
+body{
+    background-color: rgb(255, 234, 255);
+}
+h1{
+    text-align : center;
+}
+h2{
+    text-align : center;
+}
+input {
+    width: 130px;   
+    height: 30px; 
+}
+p{
+    text-align : center;
+}
+button{
+    padding: 5px 15px;
+    color:black;
+    background-color: rgb(155, 46, 174);
+    display: block;
+    margin: 0 auto;
+}
